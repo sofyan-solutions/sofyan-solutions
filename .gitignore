@@ -1,0 +1,151 @@
+# IDE and Editor files
+.cursor/
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# GitHub folder (local config only)
+# Note: .github/profile/README.md should be committed if you want to use it
+.github/
+# Uncomment below if you want to keep .github/profile/README.md
+# !.github/profile/README.md
+
+# Credentials and sensitive files
+*.key
+*.pem
+*.p12
+*.pfx
+*.crt
+*.cer
+*.env
+*.env.local
+*.env.*.local
+.envrc
+secrets/
+credentials/
+*.secret
+*.credentials
+config.json
+config.local.json
+*.config.local.*
+
+# API Keys and Tokens
+api-keys.txt
+tokens.txt
+.secrets
+.secret
+*.token
+
+# Database files
+*.db
+*.sqlite
+*.sqlite3
+*.db-shm
+*.db-wal
+
+# Logs
+*.log
+logs/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+lerna-debug.log*
+
+# Dependencies
+node_modules/
+vendor/
+bower_components/
+
+# Build outputs
+dist/
+build/
+out/
+.next/
+.nuxt/
+.cache/
+.parcel-cache/
+
+# OS files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+desktop.ini
+
+# Temporary files
+*.tmp
+*.temp
+*.bak
+*.backup
+*.old
+*.orig
+
+# Package manager files
+package-lock.json
+yarn.lock
+pnpm-lock.yaml
+
+# Coverage and testing
+coverage/
+.nyc_output/
+*.lcov
+.coverage/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+env/
+ENV/
+
+# Java
+*.class
+*.jar
+*.war
+*.ear
+*.zip
+*.tar.gz
+*.rar
+target/
+
+# .NET
+bin/
+obj/
+*.user
+*.suo
+*.cache
+
+# Local configuration files
+local.json
+local.config.js
+.local
+local/
+
+# Backup files
+*.backup
+*.bak
+*.old
+
+# System files
+*.swp
+*.swo
+*~
+.fuse_hidden*
+.directory
+.Trash-*
+
+# Personal notes and drafts
+notes/
+drafts/
+TODO.local
+NOTES.md.local
+
